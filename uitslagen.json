@@ -1,9 +1,31 @@
 {
-  "updated_at": "2026-11-28T18:00:21.741784",
+  "updated_at": "2026-11-28T23:37:00.602794",
   "type": "uitslagen",
   "periode": "afgelopen week + live vandaag",
-  "total": 20,
+  "total": 21,
   "items": [
+    {
+      "id": "1979247",
+      "team": "VOKO DS 1",
+      "tegenstander": "Minerva DS 1",
+      "thuis": true,
+      "team_thuis": "VOKO DS 1",
+      "team_uit": "Minerva DS 1",
+      "datum": "Zaterdag 28 november",
+      "iso_datum": "2026-11-28",
+      "tijd": "19:00",
+      "locatie": "Sporthal VOKO-Home",
+      "competitie": "Dames Derde divisie B",
+      "stand_team": "6e in Dames Derde divisie B",
+      "sets_thuis": 2,
+      "sets_uit": 3,
+      "uitslag": "2 - 3",
+      "winst": false,
+      "setstanden": "25-19, 25-13, 26-28, 18-25, 12-15",
+      "bron": "Nevobo RSS",
+      "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/dames1_2026-2027_20261102103926848747.jpg",
+      "is_placeholder": false
+    },
     {
       "id": "2035560",
       "team": "VOKO HS 4",

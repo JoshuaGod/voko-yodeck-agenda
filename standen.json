@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:00:21.741697",
+  "updated_at": "2026-11-28T23:37:00.602714",
   "categories": {
     "heren": {
       "titel": "Standen Heren",
@@ -137,8 +137,8 @@
           "positie": 6,
           "positie_tekst": "6e",
           "stand_omschrijving": "6e in Dames Derde divisie B",
-          "gespeeld": 7,
-          "punten": 16,
+          "gespeeld": 8,
+          "punten": 18,
           "standen": [
             {
               "type": "competitie",
@@ -147,8 +147,8 @@
               "display_klasse": "Dames Derde divisie B",
               "positie": 6,
               "positie_tekst": "6e",
-              "gespeeld": 7,
-              "punten": 16,
+              "gespeeld": 8,
+              "punten": 18,
               "stand_omschrijving": "6e in Dames Derde divisie B"
             },
             {

@@ -1,27 +1,9 @@
 {
-  "updated_at": "2026-11-28T18:00:21.742321",
+  "updated_at": "2026-11-28T23:37:00.603308",
   "type": "programma",
   "periode": "komende 7 dagen",
-  "total": 4,
+  "total": 3,
   "items": [
-    {
-      "id": "1979247",
-      "team": "VOKO DS 1",
-      "tegenstander": "Minerva DS 1",
-      "thuis": true,
-      "team_thuis": "VOKO DS 1",
-      "team_uit": "Minerva DS 1",
-      "datum": "Zaterdag 28 november",
-      "iso_datum": "2026-11-28",
-      "tijd": "19:00",
-      "locatie": "VOKO-home",
-      "competitie": "Dames Derde divisie B",
-      "stand_team": "6e in Dames Derde divisie B",
-      "bron": "Nevobo RSS",
-      "is_volleystars": false,
-      "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/dames1_2026-2027_20261102103926848747.jpg",
-      "is_placeholder": false
-    },
     {
       "id": "2035326",
       "team": "VOKO DS 2",
