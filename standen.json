@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T03:07:48.669161",
+  "updated_at": "2026-12-01T10:24:29.604496",
   "categories": {
     "heren": {
       "titel": "Standen Heren",
@@ -195,9 +195,9 @@
         {
           "team": "VOKO DS 3",
           "klasse": "ORV 2e Klasse Dames",
-          "positie": 4,
-          "positie_tekst": "4e",
-          "stand_omschrijving": "4e in 2e Klasse Dames (ORV)",
+          "positie": 5,
+          "positie_tekst": "5e",
+          "stand_omschrijving": "5e in 2e Klasse Dames (ORV)",
           "gespeeld": 7,
           "punten": 16,
           "bron": "ORV Breda",
@@ -207,11 +207,11 @@
               "label": "ORV",
               "klasse": "ORV 2e Klasse Dames",
               "display_klasse": "2e Klasse Dames",
-              "positie": 4,
-              "positie_tekst": "4e",
+              "positie": 5,
+              "positie_tekst": "5e",
               "gespeeld": 7,
               "punten": 16,
-              "stand_omschrijving": "4e in 2e Klasse Dames (ORV)"
+              "stand_omschrijving": "5e in 2e Klasse Dames (ORV)"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204004538.jpg",
@@ -226,9 +226,9 @@
         {
           "team": "VOKO MA 1",
           "klasse": "Meiden A 1e Klasse C",
-          "positie": 1,
-          "positie_tekst": "1e",
-          "stand_omschrijving": "1e in Meiden A 1e Klasse C",
+          "positie": 2,
+          "positie_tekst": "2e",
+          "stand_omschrijving": "2e in Meiden A 1e Klasse C",
           "gespeeld": 8,
           "punten": 24,
           "standen": [
@@ -237,11 +237,11 @@
               "label": "1e helft",
               "klasse": "Meiden A 1e Klasse C Eerste helft",
               "display_klasse": "Meiden A 1e Klasse C",
-              "positie": 1,
-              "positie_tekst": "1e",
+              "positie": 2,
+              "positie_tekst": "2e",
               "gespeeld": 8,
               "punten": 24,
-              "stand_omschrijving": "1e in Meiden A 1e Klasse C"
+              "stand_omschrijving": "2e in Meiden A 1e Klasse C"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204049274.jpg",
