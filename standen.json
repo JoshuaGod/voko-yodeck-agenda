@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T10:24:29.604496",
+  "updated_at": "2026-12-02T17:15:23.602883",
   "categories": {
     "heren": {
       "titel": "Standen Heren",
@@ -83,7 +83,7 @@
           "positie": 6,
           "positie_tekst": "6e",
           "stand_omschrijving": "6e in Heren 3e Klasse C",
-          "gespeeld": 5,
+          "gespeeld": 6,
           "punten": 3,
           "standen": [
             {
@@ -93,7 +93,7 @@
               "display_klasse": "Heren 3e Klasse C",
               "positie": 6,
               "positie_tekst": "6e",
-              "gespeeld": 5,
+              "gespeeld": 6,
               "punten": 3,
               "stand_omschrijving": "6e in Heren 3e Klasse C"
             }
@@ -170,22 +170,22 @@
         {
           "team": "VOKO DS 2",
           "klasse": "Dames 3e Klasse G",
-          "positie": 3,
-          "positie_tekst": "3e",
-          "stand_omschrijving": "3e in Dames 3e Klasse G",
-          "gespeeld": 7,
-          "punten": 24,
+          "positie": 2,
+          "positie_tekst": "2e",
+          "stand_omschrijving": "2e in Dames 3e Klasse G",
+          "gespeeld": 8,
+          "punten": 29,
           "standen": [
             {
               "type": "competitie",
               "label": "Competitie",
               "klasse": "Dames 3e Klasse G",
               "display_klasse": "Dames 3e Klasse G",
-              "positie": 3,
-              "positie_tekst": "3e",
-              "gespeeld": 7,
-              "punten": 24,
-              "stand_omschrijving": "3e in Dames 3e Klasse G"
+              "positie": 2,
+              "positie_tekst": "2e",
+              "gespeeld": 8,
+              "punten": 29,
+              "stand_omschrijving": "2e in Dames 3e Klasse G"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204014728.jpg",

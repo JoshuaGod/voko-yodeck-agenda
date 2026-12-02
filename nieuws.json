@@ -1,24 +1,8 @@
 {
-  "updated_at": "2026-12-01T10:23:52.308895",
+  "updated_at": "2026-12-02T17:14:42.700437",
   "filter": "afgelopen 3 maanden",
-  "total": 4,
+  "total": 1,
   "items": [
-    {
-      "titel": "Even voorstellen - Daniëlle Götz",
-      "datum": "19 november 2026",
-      "iso_datum": "2026-11-19T00:00:00",
-      "tekst": "Even voorstellen - Daniëlle Götz is het nieuwe aanspreekpunt voor onze ledenadministratie\n\nMijn naam is Daniëlle, ik ben 29 jaar en speel sinds dit seizoen bij dames 1 van VOKO. Na een tijdje niet te hebben gevolleybald, begon het toch weer te kriebelen en kon ik het niet laten om de volleybalschoenen weer uit de kast te trekken.\n\nIk woon inmiddels samen met mijn vriend in Terheijden. Hoewel ik lange tijd in Nijmegen heb gewoond en daar ook heb gevolleybald, liggen mijn roots officieel in Limburg. Een beetje een mix dus!\n\nNaast het volleyballen heb ik sinds dit seizoen ook de ledenadministratie van VOKO op me genomen. Met volleyballen ben ik inmiddels wel vertrouwd, maar de ledenadministratie is voor mij weer een heel nieuwe tak van sport. Een leuke nieuwe uitdaging dus!\n\nHopelijk bij VOKO!",
-      "paragrafen": [
-        "Even voorstellen - Daniëlle Götz is het nieuwe aanspreekpunt voor onze ledenadministratie",
-        "Mijn naam is Daniëlle, ik ben 29 jaar en speel sinds dit seizoen bij dames 1 van VOKO. Na een tijdje niet te hebben gevolleybald, begon het toch weer te kriebelen en kon ik het niet laten om de volleybalschoenen weer uit de kast te trekken.",
-        "Ik woon inmiddels samen met mijn vriend in Terheijden. Hoewel ik lange tijd in Nijmegen heb gewoond en daar ook heb gevolleybald, liggen mijn roots officieel in Limburg. Een beetje een mix dus!",
-        "Naast het volleyballen heb ik sinds dit seizoen ook de ledenadministratie van VOKO op me genomen. Met volleyballen ben ik inmiddels wel vertrouwd, maar de ledenadministratie is voor mij weer een heel nieuwe tak van sport. Een leuke nieuwe uitdaging dus!",
-        "Hopelijk bij VOKO!"
-      ],
-      "link": "https://www.voko-oosterhout.nl/nieuws/32/?nid=13&np=",
-      "afbeelding": "https://www.voko-oosterhout.nl/back-site/upload-bs/voko-oosterhout/fotoalbums/nieuws/_600x600/danielle_20261118221753508.jpg",
-      "is_flyer": false
-    },
     {
       "titel": "Grote Club Actie",
       "datum": "19 november 2026",
@@ -33,34 +17,6 @@
       "link": "https://www.voko-oosterhout.nl/nieuws/32/?nid=14&np=",
       "afbeelding": "https://www.voko-oosterhout.nl/back-site/upload-bs/voko-oosterhout/fotoalbums/nieuws/_600x600/photo-2026-11-12-13-28-01_20261119211015978.jpg",
       "is_flyer": false
-    },
-    {
-      "titel": "Openen van de zaal op de thuisspeeldagen",
-      "datum": "3 oktober 2026",
-      "iso_datum": "2026-10-03T00:00:00",
-      "tekst": "Heb jij de eerste bardienst/zaalwacht van de dag? Dan ben je niet alleen verantwoordelijk voor je dienst, maar ook voor het regelen van de sleutel en het openen van de zaal.\n\n• Controleer Clubtaken voor het rooster: Weet vooraf wanneer je de eerste dienst hebt.\n• Regel de sleutel van te voren: Zorg dat je tijdig weet waar je de sleutel ophaalt en hoe je binnen komt.\n• Wees op tijd: Zorg dat de zaal open is voordat de tegenstander arriveert. Houd hiervoor de tijden aan van Clubtaken.\n\nZorg dat de thuisspeeldag vlekkeloos start en laat niemand voor een gesloten deur staan.",
-      "paragrafen": [
-        "Heb jij de eerste bardienst/zaalwacht van de dag? Dan ben je niet alleen verantwoordelijk voor je dienst, maar ook voor het regelen van de sleutel en het openen van de zaal.",
-        "• Controleer Clubtaken voor het rooster: Weet vooraf wanneer je de eerste dienst hebt.\n• Regel de sleutel van te voren: Zorg dat je tijdig weet waar je de sleutel ophaalt en hoe je binnen komt.\n• Wees op tijd: Zorg dat de zaal open is voordat de tegenstander arriveert. Houd hiervoor de tijden aan van Clubtaken.",
-        "Zorg dat de thuisspeeldag vlekkeloos start en laat niemand voor een gesloten deur staan."
-      ],
-      "link": "https://www.voko-oosterhout.nl/nieuws/32/?nid=12&np=",
-      "afbeelding": "https://www.voko-oosterhout.nl/back-site/upload-bs/voko-oosterhout/fotoalbums/nieuws/_600x600/image_20261028160857347.png",
-      "is_flyer": false
-    },
-    {
-      "titel": "Vacatures!",
-      "datum": "2 oktober 2026",
-      "iso_datum": "2026-10-02T00:00:00",
-      "tekst": "Binnen VOKO zijn we altijd op zoek naar mensen die ons kunnen helpen. Concreet zijn we in ieder geval op zoek naar de volgende posities:\n\n• Secretaris (Bestuursfunctie - gem. 2u per week)\n• Technische Commissie Lid (TC - gem. 4u per maand)\n\nBen je geïnteresseerd. stuur een mailtje naar info@voko-oosterhout.nl",
-      "paragrafen": [
-        "Binnen VOKO zijn we altijd op zoek naar mensen die ons kunnen helpen. Concreet zijn we in ieder geval op zoek naar de volgende posities:",
-        "• Secretaris (Bestuursfunctie - gem. 2u per week)\n• Technische Commissie Lid (TC - gem. 4u per maand)",
-        "Ben je geïnteresseerd. stuur een mailtje naar info@voko-oosterhout.nl"
-      ],
-      "link": "https://www.voko-oosterhout.nl/nieuws/32/?nid=11&np=",
-      "afbeelding": "https://www.voko-oosterhout.nl/back-site/upload-bs/voko-oosterhout/fotoalbums/nieuws/_600x600/afbeelding_20261002140105671.png",
-      "is_flyer": true
     }
   ]
 }
