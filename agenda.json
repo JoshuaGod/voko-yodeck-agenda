@@ -1,12 +1,7 @@
 {
-  "updated_at": "2026-12-02T17:14:39.408325",
-  "total_upcoming": 10,
+  "updated_at": "2026-12-03T21:20:05.688436",
+  "total_upcoming": 9,
   "items": [
-    {
-      "datum": "2 december",
-      "titel": "Pietentraining - Volleystars",
-      "iso_datum": "2026-12-02"
-    },
     {
       "datum": "30 december",
       "titel": "Oliebollen Toernooi",
@@ -31,6 +26,11 @@
       "datum": "10 april",
       "titel": "Eindfeest",
       "iso_datum": "2027-04-10"
+    },
+    {
+      "datum": "27 april",
+      "titel": "VOKO op de Markt - Koningsdag",
+      "iso_datum": "2027-04-27"
     }
   ]
 }
