@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:25:32.955479",
+  "updated_at": "2026-12-09T06:25:54.614982",
   "categories": {
     "heren": {
       "titel": "Standen Heren",
@@ -80,9 +80,9 @@
         {
           "team": "VOKO HS 4",
           "klasse": "Heren 3e Klasse C",
-          "positie": 6,
-          "positie_tekst": "6e",
-          "stand_omschrijving": "6e in Heren 3e Klasse C",
+          "positie": 7,
+          "positie_tekst": "7e",
+          "stand_omschrijving": "7e in Heren 3e Klasse C",
           "gespeeld": 6,
           "punten": 3,
           "standen": [
@@ -91,11 +91,11 @@
               "label": "Competitie",
               "klasse": "Heren 3e Klasse C",
               "display_klasse": "Heren 3e Klasse C",
-              "positie": 6,
-              "positie_tekst": "6e",
+              "positie": 7,
+              "positie_tekst": "7e",
               "gespeeld": 6,
               "punten": 3,
-              "stand_omschrijving": "6e in Heren 3e Klasse C"
+              "stand_omschrijving": "7e in Heren 3e Klasse C"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204039331.jpg",
@@ -195,11 +195,11 @@
         {
           "team": "VOKO DS 3",
           "klasse": "ORV 2e Klasse Dames",
-          "positie": 5,
-          "positie_tekst": "5e",
-          "stand_omschrijving": "5e in 2e Klasse Dames (ORV)",
-          "gespeeld": 7,
-          "punten": 16,
+          "positie": 4,
+          "positie_tekst": "4e",
+          "stand_omschrijving": "4e in 2e Klasse Dames (ORV)",
+          "gespeeld": 8,
+          "punten": 17,
           "bron": "ORV Breda",
           "standen": [
             {
@@ -207,11 +207,11 @@
               "label": "ORV",
               "klasse": "ORV 2e Klasse Dames",
               "display_klasse": "2e Klasse Dames",
-              "positie": 5,
-              "positie_tekst": "5e",
-              "gespeeld": 7,
-              "punten": 16,
-              "stand_omschrijving": "5e in 2e Klasse Dames (ORV)"
+              "positie": 4,
+              "positie_tekst": "4e",
+              "gespeeld": 8,
+              "punten": 17,
+              "stand_omschrijving": "4e in 2e Klasse Dames (ORV)"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204004538.jpg",
