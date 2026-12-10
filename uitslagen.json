@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-09T06:25:54.615058",
+  "updated_at": "2026-12-10T10:10:01.237156",
   "type": "uitslagen",
   "periode": "afgelopen week + live vandaag",
-  "total": 16,
+  "total": 15,
   "items": [
     {
       "id": "ORV_7_10_20261208",
@@ -333,28 +333,6 @@
       "bron": "Nevobo RSS",
       "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204014728.jpg",
       "is_placeholder": true
-    },
-    {
-      "id": "1979300",
-      "team": "VOKO HS 1",
-      "tegenstander": "De Moriaan Symmachia Roosendaal HS 1",
-      "thuis": true,
-      "team_thuis": "VOKO HS 1",
-      "team_uit": "De Moriaan Symmachia Roosendaal HS 1",
-      "datum": "Woensdag 25 november",
-      "iso_datum": "2026-11-25",
-      "tijd": "21:00",
-      "locatie": "Sporthal VOKO-Home",
-      "competitie": "Heren Derde divisie B",
-      "stand_team": "9e in Heren Derde divisie B",
-      "sets_thuis": 0,
-      "sets_uit": 4,
-      "uitslag": "0 - 4",
-      "winst": false,
-      "setstanden": "14-25, 23-25, 15-25, 12-25",
-      "bron": "Nevobo RSS",
-      "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/photo-2026-09-24-18-18-05_20260924185739577269.jpg",
-      "is_placeholder": false
     }
   ]
 }
