@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:10:01.236940",
+  "updated_at": "2026-12-11T11:24:20.608907",
   "categories": {
     "heren": {
       "titel": "Standen Heren",
@@ -11,7 +11,7 @@
           "positie": 9,
           "positie_tekst": "9e",
           "stand_omschrijving": "9e in Heren Derde divisie B",
-          "gespeeld": 7,
+          "gespeeld": 8,
           "punten": 11,
           "standen": [
             {
@@ -21,7 +21,7 @@
               "display_klasse": "Heren Derde divisie B",
               "positie": 9,
               "positie_tekst": "9e",
-              "gespeeld": 7,
+              "gespeeld": 8,
               "punten": 11,
               "stand_omschrijving": "9e in Heren Derde divisie B"
             }
@@ -32,9 +32,9 @@
         {
           "team": "VOKO HS 2",
           "klasse": "Heren 1e Klasse D",
-          "positie": 9,
-          "positie_tekst": "9e",
-          "stand_omschrijving": "9e in Heren 1e Klasse D",
+          "positie": 10,
+          "positie_tekst": "10e",
+          "stand_omschrijving": "10e in Heren 1e Klasse D",
           "gespeeld": 8,
           "punten": 10,
           "standen": [
@@ -43,11 +43,11 @@
               "label": "Competitie",
               "klasse": "Heren 1e Klasse D",
               "display_klasse": "Heren 1e Klasse D",
-              "positie": 9,
-              "positie_tekst": "9e",
+              "positie": 10,
+              "positie_tekst": "10e",
               "gespeeld": 8,
               "punten": 10,
-              "stand_omschrijving": "9e in Heren 1e Klasse D"
+              "stand_omschrijving": "10e in Heren 1e Klasse D"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204030542.jpg",
