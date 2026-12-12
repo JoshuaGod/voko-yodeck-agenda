@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:24:20.608907",
+  "updated_at": "2026-12-12T10:20:58.583815",
   "categories": {
     "heren": {
       "titel": "Standen Heren",
@@ -83,7 +83,7 @@
           "positie": 7,
           "positie_tekst": "7e",
           "stand_omschrijving": "7e in Heren 3e Klasse C",
-          "gespeeld": 6,
+          "gespeeld": 7,
           "punten": 3,
           "standen": [
             {
@@ -93,7 +93,7 @@
               "display_klasse": "Heren 3e Klasse C",
               "positie": 7,
               "positie_tekst": "7e",
-              "gespeeld": 6,
+              "gespeeld": 7,
               "punten": 3,
               "stand_omschrijving": "7e in Heren 3e Klasse C"
             }
@@ -137,8 +137,8 @@
           "positie": 6,
           "positie_tekst": "6e",
           "stand_omschrijving": "6e in Dames Derde divisie B",
-          "gespeeld": 8,
-          "punten": 18,
+          "gespeeld": 9,
+          "punten": 19,
           "standen": [
             {
               "type": "competitie",
@@ -147,8 +147,8 @@
               "display_klasse": "Dames Derde divisie B",
               "positie": 6,
               "positie_tekst": "6e",
-              "gespeeld": 8,
-              "punten": 18,
+              "gespeeld": 9,
+              "punten": 19,
               "stand_omschrijving": "6e in Dames Derde divisie B"
             },
             {
@@ -277,7 +277,7 @@
           "positie": 5,
           "positie_tekst": "5e",
           "stand_omschrijving": "5e in Meiden B 1e Klasse D",
-          "gespeeld": 7,
+          "gespeeld": 8,
           "punten": 5,
           "standen": [
             {
@@ -287,7 +287,7 @@
               "display_klasse": "Meiden B 1e Klasse D",
               "positie": 5,
               "positie_tekst": "5e",
-              "gespeeld": 7,
+              "gespeeld": 8,
               "punten": 5,
               "stand_omschrijving": "5e in Meiden B 1e Klasse D"
             }
