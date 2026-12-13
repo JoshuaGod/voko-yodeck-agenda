@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:20:58.583815",
+  "updated_at": "2026-12-13T01:53:38.157057",
   "categories": {
     "heren": {
       "titel": "Standen Heren",
@@ -35,8 +35,8 @@
           "positie": 10,
           "positie_tekst": "10e",
           "stand_omschrijving": "10e in Heren 1e Klasse D",
-          "gespeeld": 8,
-          "punten": 10,
+          "gespeeld": 9,
+          "punten": 11,
           "standen": [
             {
               "type": "competitie",
@@ -45,8 +45,8 @@
               "display_klasse": "Heren 1e Klasse D",
               "positie": 10,
               "positie_tekst": "10e",
-              "gespeeld": 8,
-              "punten": 10,
+              "gespeeld": 9,
+              "punten": 11,
               "stand_omschrijving": "10e in Heren 1e Klasse D"
             }
           ],
@@ -59,8 +59,8 @@
           "positie": 6,
           "positie_tekst": "6e",
           "stand_omschrijving": "6e in Heren 2e Klasse D",
-          "gespeeld": 6,
-          "punten": 11,
+          "gespeeld": 7,
+          "punten": 12,
           "standen": [
             {
               "type": "competitie",
@@ -69,8 +69,8 @@
               "display_klasse": "Heren 2e Klasse D",
               "positie": 6,
               "positie_tekst": "6e",
-              "gespeeld": 6,
-              "punten": 11,
+              "gespeeld": 7,
+              "punten": 12,
               "stand_omschrijving": "6e in Heren 2e Klasse D"
             }
           ],
@@ -298,22 +298,22 @@
         {
           "team": "VOKO MB 2",
           "klasse": "Meiden B 3e Klasse E",
-          "positie": 3,
-          "positie_tekst": "3e",
-          "stand_omschrijving": "3e in Meiden B 3e Klasse E",
-          "gespeeld": 7,
-          "punten": 16,
+          "positie": 4,
+          "positie_tekst": "4e",
+          "stand_omschrijving": "4e in Meiden B 3e Klasse E",
+          "gespeeld": 8,
+          "punten": 17,
           "standen": [
             {
               "type": "1e_helft",
               "label": "1e helft",
               "klasse": "Meiden B 3e Klasse E Eerste helft",
               "display_klasse": "Meiden B 3e Klasse E",
-              "positie": 3,
-              "positie_tekst": "3e",
-              "gespeeld": 7,
-              "punten": 16,
-              "stand_omschrijving": "3e in Meiden B 3e Klasse E"
+              "positie": 4,
+              "positie_tekst": "4e",
+              "gespeeld": 8,
+              "punten": 17,
+              "stand_omschrijving": "4e in Meiden B 3e Klasse E"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204059145.jpg",
@@ -322,9 +322,9 @@
         {
           "team": "VOKO MC 1",
           "klasse": "C Jeugd 3e Klasse J",
-          "positie": 1,
-          "positie_tekst": "1e",
-          "stand_omschrijving": "1e in C Jeugd 3e Klasse J",
+          "positie": 3,
+          "positie_tekst": "3e",
+          "stand_omschrijving": "3e in C Jeugd 3e Klasse J",
           "gespeeld": 8,
           "punten": 22,
           "standen": [
@@ -333,11 +333,11 @@
               "label": "1e helft",
               "klasse": "C Jeugd 3e Klasse J Eerste helft",
               "display_klasse": "C Jeugd 3e Klasse J",
-              "positie": 1,
-              "positie_tekst": "1e",
+              "positie": 3,
+              "positie_tekst": "3e",
               "gespeeld": 8,
               "punten": 22,
-              "stand_omschrijving": "1e in C Jeugd 3e Klasse J"
+              "stand_omschrijving": "3e in C Jeugd 3e Klasse J"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204104739.jpg",
@@ -349,7 +349,7 @@
           "positie": 6,
           "positie_tekst": "6e",
           "stand_omschrijving": "6e in C Jeugd 3e Klasse K",
-          "gespeeld": 9,
+          "gespeeld": 10,
           "punten": 9,
           "standen": [
             {
@@ -359,7 +359,7 @@
               "display_klasse": "C Jeugd 3e Klasse K",
               "positie": 6,
               "positie_tekst": "6e",
-              "gespeeld": 9,
+              "gespeeld": 10,
               "punten": 9,
               "stand_omschrijving": "6e in C Jeugd 3e Klasse K"
             }
