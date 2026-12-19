@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:24:09.813422",
+  "updated_at": "2026-12-19T19:36:45.192833",
   "categories": {
     "heren": {
       "titel": "Standen Heren",
@@ -134,9 +134,9 @@
         {
           "team": "VOKO DS 1",
           "klasse": "Dames Derde divisie B",
-          "positie": 6,
-          "positie_tekst": "6e",
-          "stand_omschrijving": "6e in Dames Derde divisie B",
+          "positie": 7,
+          "positie_tekst": "7e",
+          "stand_omschrijving": "7e in Dames Derde divisie B",
           "gespeeld": 9,
           "punten": 19,
           "standen": [
@@ -145,11 +145,11 @@
               "label": "Competitie",
               "klasse": "Dames Derde divisie B",
               "display_klasse": "Dames Derde divisie B",
-              "positie": 6,
-              "positie_tekst": "6e",
+              "positie": 7,
+              "positie_tekst": "7e",
               "gespeeld": 9,
               "punten": 19,
-              "stand_omschrijving": "6e in Dames Derde divisie B"
+              "stand_omschrijving": "7e in Dames Derde divisie B"
             },
             {
               "type": "beker",

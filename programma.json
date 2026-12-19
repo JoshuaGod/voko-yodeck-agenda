@@ -1,26 +1,7 @@
 {
-  "updated_at": "2026-12-19T15:24:09.813821",
+  "updated_at": "2026-12-19T19:36:45.193180",
   "type": "programma",
   "periode": "komende 7 dagen",
-  "total": 1,
-  "items": [
-    {
-      "id": "2083017",
-      "team": "VOKO MA 1",
-      "tegenstander": "VC Polaris MA 1",
-      "thuis": true,
-      "team_thuis": "VOKO MA 1",
-      "team_uit": "VC Polaris MA 1",
-      "datum": "Zaterdag 19 december",
-      "iso_datum": "2026-12-19",
-      "tijd": "15:00",
-      "locatie": "VOKO-home",
-      "competitie": "Meiden A 1e Klasse C Eerste helft",
-      "stand_team": "2e in Meiden A 1e Klasse C Eerste helft",
-      "bron": "Nevobo RSS",
-      "is_volleystars": false,
-      "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204049274.jpg",
-      "is_placeholder": true
-    }
-  ]
+  "total": 0,
+  "items": []
 }
