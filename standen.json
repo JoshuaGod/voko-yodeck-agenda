@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:13:38.669805",
+  "updated_at": "2026-12-19T15:24:09.813422",
   "categories": {
     "heren": {
       "titel": "Standen Heren",
@@ -80,22 +80,22 @@
         {
           "team": "VOKO HS 4",
           "klasse": "Heren 3e Klasse C",
-          "positie": 7,
-          "positie_tekst": "7e",
-          "stand_omschrijving": "7e in Heren 3e Klasse C",
-          "gespeeld": 7,
-          "punten": 3,
+          "positie": 6,
+          "positie_tekst": "6e",
+          "stand_omschrijving": "6e in Heren 3e Klasse C",
+          "gespeeld": 8,
+          "punten": 4,
           "standen": [
             {
               "type": "competitie",
               "label": "Competitie",
               "klasse": "Heren 3e Klasse C",
               "display_klasse": "Heren 3e Klasse C",
-              "positie": 7,
-              "positie_tekst": "7e",
-              "gespeeld": 7,
-              "punten": 3,
-              "stand_omschrijving": "7e in Heren 3e Klasse C"
+              "positie": 6,
+              "positie_tekst": "6e",
+              "gespeeld": 8,
+              "punten": 4,
+              "stand_omschrijving": "6e in Heren 3e Klasse C"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204039331.jpg",
