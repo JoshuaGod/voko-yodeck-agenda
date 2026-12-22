@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:54:33.178968",
+  "updated_at": "2026-12-22T03:00:41.383571",
   "categories": {
     "heren": {
       "titel": "Standen Heren",
@@ -191,6 +191,31 @@
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/whatsapp-image-2026-11-27-at-225212-1_20261214124416847592.jpg",
           "is_placeholder": false,
           "bron": "Nevobo"
+        },
+        {
+          "team": "VOKO DS 3",
+          "klasse": "ORV 2e Klasse Dames",
+          "positie": 4,
+          "positie_tekst": "4e",
+          "stand_omschrijving": "4e in 2e Klasse Dames (ORV)",
+          "gespeeld": 8,
+          "punten": 17,
+          "bron": "ORV Breda",
+          "standen": [
+            {
+              "type": "competitie",
+              "label": "ORV",
+              "klasse": "ORV 2e Klasse Dames",
+              "display_klasse": "2e Klasse Dames",
+              "positie": 4,
+              "positie_tekst": "4e",
+              "gespeeld": 8,
+              "punten": 17,
+              "stand_omschrijving": "4e in 2e Klasse Dames (ORV)"
+            }
+          ],
+          "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204004538.jpg",
+          "is_placeholder": true
         }
       ]
     },

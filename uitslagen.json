@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T00:54:33.179008",
+  "updated_at": "2026-12-22T03:00:41.383781",
   "type": "uitslagen",
   "periode": "afgelopen week + live vandaag",
-  "total": 5,
+  "total": 6,
   "items": [
     {
       "id": "2083017",
@@ -113,6 +113,28 @@
       "bron": "Nevobo RSS",
       "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/photo-2026-09-24-18-18-05_20260924185739577269.jpg",
       "is_placeholder": false
+    },
+    {
+      "id": "ORV_7_10_20261208",
+      "team": "VOKO DS 3",
+      "tegenstander": "RVC dames 2",
+      "thuis": false,
+      "team_thuis": "RVC dames 2",
+      "team_uit": "VOKO DS 3",
+      "datum": "Dinsdag 8 december",
+      "iso_datum": "2026-12-08",
+      "tijd": "20:30",
+      "locatie": "Sporthal De Opperdam",
+      "competitie": "ORV 2e Klasse Dames",
+      "stand_team": "4e in 2e Klasse Dames (ORV)",
+      "sets_thuis": 3,
+      "sets_uit": 1,
+      "uitslag": "3 - 1",
+      "winst": false,
+      "setstanden": "25-18, 25-6, 25-20, 21-25",
+      "bron": "ORV Breda",
+      "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204004538.jpg",
+      "is_placeholder": true
     }
   ]
 }
