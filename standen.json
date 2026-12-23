@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:00:41.383571",
+  "updated_at": "2026-12-23T01:57:03.613161",
   "categories": {
     "heren": {
       "titel": "Standen Heren",
@@ -242,6 +242,17 @@
               "gespeeld": 8,
               "punten": 24,
               "stand_omschrijving": "2e in Meiden A 1e Klasse C"
+            },
+            {
+              "type": "2e_helft",
+              "label": "2e helft",
+              "klasse": "Meiden A Hoofdklasse C Tweede helft",
+              "display_klasse": "Meiden A Hoofdklasse C",
+              "positie": 0,
+              "positie_tekst": "0e",
+              "gespeeld": 0,
+              "punten": 0,
+              "stand_omschrijving": "0e in Meiden A Hoofdklasse C"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204049274.jpg",
@@ -266,6 +277,17 @@
               "gespeeld": 9,
               "punten": 37,
               "stand_omschrijving": "1e in Meiden A 1e Klasse D"
+            },
+            {
+              "type": "2e_helft",
+              "label": "2e helft",
+              "klasse": "Meiden A 1e Klasse D Tweede helft",
+              "display_klasse": "Meiden A 1e Klasse D",
+              "positie": 0,
+              "positie_tekst": "0e",
+              "gespeeld": 0,
+              "punten": 0,
+              "stand_omschrijving": "0e in Meiden A 1e Klasse D"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204009442.jpg",
@@ -290,6 +312,17 @@
               "gespeeld": 8,
               "punten": 5,
               "stand_omschrijving": "5e in Meiden B 1e Klasse D"
+            },
+            {
+              "type": "2e_helft",
+              "label": "2e helft",
+              "klasse": "Meiden B 1e Klasse E Tweede helft",
+              "display_klasse": "Meiden B 1e Klasse E",
+              "positie": 0,
+              "positie_tekst": "0e",
+              "gespeeld": 0,
+              "punten": 0,
+              "stand_omschrijving": "0e in Meiden B 1e Klasse E"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204054485.jpg",
@@ -314,6 +347,17 @@
               "gespeeld": 8,
               "punten": 17,
               "stand_omschrijving": "4e in Meiden B 3e Klasse E"
+            },
+            {
+              "type": "2e_helft",
+              "label": "2e helft",
+              "klasse": "Meiden B 3e Klasse D Tweede helft",
+              "display_klasse": "Meiden B 3e Klasse D",
+              "positie": 0,
+              "positie_tekst": "0e",
+              "gespeeld": 0,
+              "punten": 0,
+              "stand_omschrijving": "0e in Meiden B 3e Klasse D"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204059145.jpg",
@@ -338,6 +382,17 @@
               "gespeeld": 8,
               "punten": 22,
               "stand_omschrijving": "3e in C Jeugd 3e Klasse J"
+            },
+            {
+              "type": "2e_helft",
+              "label": "2e helft",
+              "klasse": "C Jeugd 3e Klasse J Tweede helft",
+              "display_klasse": "C Jeugd 3e Klasse J",
+              "positie": 0,
+              "positie_tekst": "0e",
+              "gespeeld": 0,
+              "punten": 0,
+              "stand_omschrijving": "0e in C Jeugd 3e Klasse J"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817204104739.jpg",
@@ -362,6 +417,17 @@
               "gespeeld": 10,
               "punten": 9,
               "stand_omschrijving": "6e in C Jeugd 3e Klasse K"
+            },
+            {
+              "type": "2e_helft",
+              "label": "2e helft",
+              "klasse": "C Jeugd 3e Klasse K Tweede helft",
+              "display_klasse": "C Jeugd 3e Klasse K",
+              "positie": 0,
+              "positie_tekst": "0e",
+              "gespeeld": 0,
+              "punten": 0,
+              "stand_omschrijving": "0e in C Jeugd 3e Klasse K"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/placeholder_20241213222914264_20250817203958607.jpg",
