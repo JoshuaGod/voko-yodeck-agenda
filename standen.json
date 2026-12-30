@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:08:08.675490",
+  "updated_at": "2026-12-30T02:25:45.224882",
   "categories": {
     "heren": {
       "titel": "Standen Heren",
@@ -161,6 +161,17 @@
               "gespeeld": 2,
               "punten": 4,
               "stand_omschrijving": "2e in Beker Dames A Poule 6"
+            },
+            {
+              "type": "beker",
+              "label": "Beker",
+              "klasse": "Beker Dames 4e ronde",
+              "display_klasse": "Beker Dames 4e ronde",
+              "positie": 0,
+              "positie_tekst": "0e",
+              "gespeeld": 0,
+              "punten": 0,
+              "stand_omschrijving": "0e in Beker Dames 4e ronde"
             }
           ],
           "team_foto": "https://www.voko-oosterhout.nl/back-site/upload/voko-oosterhout/teams/_800x600/dames1_2026-2027_20261102103926848747.jpg",
