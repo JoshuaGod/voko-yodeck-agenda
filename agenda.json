@@ -1,12 +1,7 @@
 {
-  "updated_at": "2026-12-30T02:25:36.386638",
-  "total_upcoming": 9,
+  "updated_at": "2026-12-31T02:08:19.362338",
+  "total_upcoming": 7,
   "items": [
-    {
-      "datum": "30 december",
-      "titel": "Oliebollen Toernooi",
-      "iso_datum": "2026-12-30"
-    },
     {
       "datum": "22 januari",
       "titel": "FAIRYTALE – ONCE UPON A PUBQUIZ!",
@@ -31,6 +26,11 @@
       "datum": "27 april",
       "titel": "VOKO op de Markt - Koningsdag",
       "iso_datum": "2027-04-27"
+    },
+    {
+      "datum": "2 juli",
+      "titel": "VOKO Jeugdkamp",
+      "iso_datum": "2027-07-02"
     }
   ]
 }

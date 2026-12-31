@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T02:25:40.945763",
+  "updated_at": "2026-12-31T02:08:22.760600",
   "filter": "afgelopen 3 maanden",
-  "total": 2,
+  "total": 1,
   "items": [
     {
       "titel": "Openen van de zaal op de thuisspeeldagen",
@@ -16,20 +16,6 @@
       "link": "https://www.voko-oosterhout.nl/nieuws/32/?nid=12&np=",
       "afbeelding": "https://www.voko-oosterhout.nl/back-site/upload-bs/voko-oosterhout/fotoalbums/nieuws/_600x600/image_20261028160857347.png",
       "is_flyer": false
-    },
-    {
-      "titel": "Vacatures!",
-      "datum": "2 oktober 2026",
-      "iso_datum": "2026-10-02T00:00:00",
-      "tekst": "Binnen VOKO zijn we altijd op zoek naar mensen die ons kunnen helpen. Concreet zijn we in ieder geval op zoek naar de volgende posities:\n\n• Secretaris (Bestuursfunctie - gem. 2u per week)\n• Technische Commissie Lid (TC - gem. 4u per maand)\n\nBen je geïnteresseerd. stuur een mailtje naar info@voko-oosterhout.nl",
-      "paragrafen": [
-        "Binnen VOKO zijn we altijd op zoek naar mensen die ons kunnen helpen. Concreet zijn we in ieder geval op zoek naar de volgende posities:",
-        "• Secretaris (Bestuursfunctie - gem. 2u per week)\n• Technische Commissie Lid (TC - gem. 4u per maand)",
-        "Ben je geïnteresseerd. stuur een mailtje naar info@voko-oosterhout.nl"
-      ],
-      "link": "https://www.voko-oosterhout.nl/nieuws/32/?nid=11&np=",
-      "afbeelding": "https://www.voko-oosterhout.nl/back-site/upload-bs/voko-oosterhout/fotoalbums/nieuws/_600x600/afbeelding_20261002140105671.png",
-      "is_flyer": true
     }
   ]
 }
